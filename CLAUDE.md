@@ -82,11 +82,10 @@ The site lives in `docs/`; GitHub Pages serves only that folder, so this
 file stays off the live site. Paths below are relative to `docs/`.
 
 ```
-index.html          homepage: name, "Human. Based in San Francisco.", links to writing, piano, projects, quotes; then a quote the owner chose (italic, no source); then email, linkedin at the bottom
+index.html          homepage: name, "Human. Based in San Francisco.", links to writing, piano, projects; then a quote the owner chose (italic, no source); then email, linkedin at the bottom
 writing/index.html  /writing/  the Op. lists
 piano/index.html    /piano/    recordings
 projects/index.html /projects/ projects
-quotes/index.html   /quotes/   the owner's favourite quotes
 op<N>/no<N>/index.html/op<N>/no<N>/  one essay, built from
                     `templates/essay.html` (outside docs/, never served)
 404.html            plain "Not found" line and a link home
@@ -110,8 +109,7 @@ The owner chose this homepage (Nov 2026). Keep it this short.
 <p>
 <a href="/writing/">writing</a><br>
 <a href="/piano/">piano</a><br>
-<a href="/projects/">projects</a><br>
-<a href="/quotes/">quotes</a>
+<a href="/projects/">projects</a>
 </p>
 
 <blockquote lang="fr"><i>Il ne put comprendre par où il s'était introduit, par où il s'était évadé.</i></blockquote>
@@ -152,18 +150,13 @@ In this order, as plain paragraphs:
 - Very little text. The owner said performance should carry this page, not
   writing.
 - Three plain lines, each followed by an indented list (`margin-left:40px`),
-  one item per line, in the owner's words: "Performances", "Repertoire",
-  "Current learning".
+  one item per line, in the owner's format "Composer: Work, catalogue
+  number" (e.g. "Sergei Rachmaninoff: Piano Concerto No. 3 in D minor,
+  op. 30"): "Performances", "Repertoire",
+  "Currently learning".
 - Each performance is the owner's line (composer: work), linked to the video
   on YouTube or Vimeo. No embedded players or thumbnails: the owner does not
   want them. Never put video files in the repository.
-
-## Quotes page (/quotes/)
-
-The owner's favourite quotes, newest first unless he says otherwise. Each
-is a `<blockquote>` with the quote exactly as he gives it, then `<p>` with
-who said it, as he gives it. Never pick, trim, correct or attribute quotes
-yourself.
 
 ## Projects page (/projects/)
 
