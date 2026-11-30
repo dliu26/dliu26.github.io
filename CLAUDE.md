@@ -79,7 +79,7 @@ The site lives in `docs/`; GitHub Pages serves only that folder, so this
 file stays off the live site. Paths below are relative to `docs/`.
 
 ```
-index.html          homepage: name, "Human.", links to writing, piano, projects, email
+index.html          homepage: name, "Human.", links to writing, piano, projects, email, linkedin
 writing.html        the Op. lists
 projects.html       projects, one line each (placeholder until the owner writes it)
 piano.html          recordings
@@ -106,7 +106,8 @@ The owner chose this homepage (Nov 2026). Keep it this short.
 <a href="writing.html">writing</a><br>
 <a href="piano.html">piano</a><br>
 <a href="projects.html">projects</a><br>
-<a href="mailto:danielliu092@gmail.com">email</a>
+<a href="mailto:danielliu092@gmail.com">email</a><br>
+<a href="https://www.linkedin.com/in/danlcyliu/">linkedin</a>
 </p>
 
 ```
