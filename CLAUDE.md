@@ -82,7 +82,7 @@ The site lives in `docs/`; GitHub Pages serves only that folder, so this
 file stays off the live site. Paths below are relative to `docs/`.
 
 ```
-index.html          homepage: name, "Human. Based in San Francisco.", links to writing, piano, projects; then a quote the owner chose (italic, no source); then email, linkedin at the bottom
+index.html          homepage: name, "Human. Based in San Francisco.", "Analyst at Qatalyst Partners.", links to writing, piano, projects; then a quote the owner chose (italic, no source); then email, linkedin at the bottom
 writing/index.html  /writing/  the Op. lists
 piano/index.html    /piano/    recordings
 projects/index.html /projects/ projects
@@ -105,6 +105,8 @@ The owner chose this homepage (Nov 2026). Keep it this short.
 <p><b>Daniel Liu</b></p>
 
 <p>Human. Based in San Francisco.</p>
+
+<p>Analyst at Qatalyst Partners.</p>
 
 <p>
 <a href="/writing/">writing</a><br>
