@@ -36,7 +36,7 @@ The owner writes essays in Google Docs and does not write HTML. Claude Code
 does the markup.
 
 - `/publish-essay` turns an exported essay (File > Download > Markdown) into
-  `docs/op<N>/no<N>.html` and links it from the homepage, word for word.
+  `docs/op<N>/no<N>.html` and links it from `writing.html`, word for word.
 - `/add-recording` adds a YouTube or Vimeo recording to the piano page.
 - `tools/check_verbatim.py` checks that a page's essay text matches the
   source exactly. It is a check, not a build step, and it lives outside
@@ -79,7 +79,8 @@ The site lives in `docs/`; GitHub Pages serves only that folder, so this
 file stays off the live site. Paths below are relative to `docs/`.
 
 ```
-index.html          homepage
+index.html          homepage: name, "Human.", links to writing, piano, email
+writing.html        the Op. lists
 human.html          the authorship statement
 piano.html          recordings
 op1/no1.html        essays: one file per entry, op<N>/no<N>.html
@@ -93,43 +94,27 @@ whose text is the owner's name, and ends with the link `human`.
 
 ## Reference: index.html
 
-Reproduce this structure. All visible text is placeholder until the owner
-rewrites it (rule 1).
+The owner chose this homepage (Nov 2026). Keep it this short.
 
 ```html
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Daniel Liu</title>
-<style>body{max-width:45em}</style>
-</head>
-<body>
 <p><b>Daniel Liu</b></p>
 
 <p>Human.</p>
 
-<p>Op. 1. Hero investments. The fund-defining investments in venture, one per entry.</p>
-<p style="margin-left:40px">
-No. 1 &nbsp;<a href="op1/no1.html">Accel and Facebook</a><br>
-No. 2 &nbsp;Sequoia and WhatsApp (forthcoming)<br>
-No. 3 &nbsp;Benchmark and eBay (forthcoming)
+<p>
+<a href="writing.html">writing</a><br>
+<a href="piano.html">piano</a><br>
+<a href="mailto:danielliu092@gmail.com">email</a>
 </p>
-
-<p>Op. 2. Deep dives. One startup or one category of startups per entry.</p>
-<p style="margin-left:40px">
-No. 1 &nbsp;(forthcoming)
-</p>
-
-<p>Piano. I am a professional pianist. <a href="piano.html">Recordings</a>.</p>
-
-<p><a href="mailto:TODO">email</a></p>
 
 <p><a href="human.html">human</a></p>
-</body>
-</html>
 ```
+
+The Op. lists live on `writing.html`: each Op. as a paragraph, then its
+entries indented with `style="margin-left:40px"`, one per line:
+`No. 1 &nbsp;<a href="op1/no1.html">Title</a>` when published, or
+`No. 2 &nbsp;Title (forthcoming)` when not. All visible text there is
+placeholder until the owner rewrites it (rule 1).
 
 ## Essay page (op<N>/no<N>.html)
 
@@ -146,7 +131,7 @@ In this order, as plain paragraphs:
 6. Footnotes are numbered links in the text (`[1]`) pointing to numbered
    notes at the bottom of the page. Every figure in the table gets a note
    with its source.
-7. A line with a link to all writing and the next entry.
+7. A line with a link to all writing (`writing.html`) and the next entry.
 8. The `human` link.
 
 ## Piano page (piano.html)
@@ -188,9 +173,6 @@ scope has to stay accurate: the claim covers the prose, not the code.
 
 ## Open decisions (discussed, not agreed: ask first)
 
-- **The line under the name.** It currently reads "Human." at the owner's
-  suggestion. The alternative discussed was a specific line only he could
-  write. Not settled.
 - **Debussy-style end titles.** Each essay closes with a second title in
   parentheses after an ellipsis, as in the Préludes.
 - **Dedications.** An essay opens with "to [name]".
@@ -216,6 +198,5 @@ scope has to stay accurate: the claim covers the prose, not the code.
 - No placeholder text or `TODO(owner)` comment remains.
 - The human statement is in the owner's own words.
 - Every figure in an essay table has a source note.
-- The email link has a real address.
 - The site loads at the custom domain over HTTPS, with and without `www`.
 - Pages read correctly on a phone.

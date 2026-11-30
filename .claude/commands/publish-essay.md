@@ -14,7 +14,7 @@ typo for the owner and leave it as written.
    footnotes. If he pastes text instead, save it to a scratch file outside
    the repo so the checker in step 6 has a source.
 2. Ask for anything you need that the essay does not state: which Op. and
-   No., the title, and the date (or "Draft."). Read `docs/index.html` to see
+   No., the title, and the date (or "Draft."). Read `docs/writing.html` to see
    the existing entries.
 3. Create `docs/op<N>/no<N>.html`, copying the structure of
    `docs/op1/no1.html` and following "Essay page" in CLAUDE.md. Put the body
@@ -24,7 +24,7 @@ typo for the owner and leave it as written.
    numbered notes at the bottom. Escape `&`, `<` and `>` as entities. The
    deal table (Op. 1 only) gets only figures the owner supplied with a
    source; every other value stays "...".
-5. In `docs/index.html`, make this entry a link to the new page. Change
+5. In `docs/writing.html`, make this entry a link to the new page. Change
    nothing else there. If the entry is not listed, ask the owner before
    adding it.
 6. Run `python3 tools/check_verbatim.py <source file> docs/op<N>/no<N>.html`.
