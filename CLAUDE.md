@@ -82,10 +82,9 @@ The site lives in `docs/`; GitHub Pages serves only that folder, so this
 file stays off the live site. Paths below are relative to `docs/`.
 
 ```
-index.html          homepage: name, "Human. Based in San Francisco.", "Analyst at Qatalyst Partners.", links to writing, piano, projects; then a quote the owner chose (italic, no source); then email, linkedin at the bottom
+index.html          homepage: name, "Human. Based in San Francisco.", "Analyst at Qatalyst Partners.", links to writing, piano; then a quote the owner chose (italic, no source); then email, linkedin at the bottom
 writing/index.html  /writing/  the Op. lists
 piano/index.html    /piano/    recordings
-projects/index.html /projects/ projects
 op<N>/no<N>/index.html/op<N>/no<N>/  one essay, built from
                     `templates/essay.html` (outside docs/, never served)
 404.html            plain "Not found" line and a link home
@@ -110,8 +109,7 @@ The owner chose this homepage (Nov 2026). Keep it this short.
 
 <p>
 <a href="/writing/">writing</a><br>
-<a href="/piano/">piano</a><br>
-<a href="/projects/">projects</a>
+<a href="/piano/">piano</a>
 </p>
 
 <blockquote lang="fr"><i>Il ne put comprendre par où il s'était introduit, par où il s'était évadé.</i></blockquote>
@@ -162,11 +160,7 @@ In this order, as plain paragraphs:
   rel="noopener"`). No embedded players or thumbnails: the owner does not
   want them. Never put video files in the repository.
 
-## Projects page (/projects/)
-
-One line per project, written by the owner, each with a link. The owner
-asked for this page and its homepage link in Nov 2026, which replaces the
-earlier "decided against" note about a projects section.
+There is no projects page: the owner removed it (Nov 2026).
 
 ## Hosting and domain
 
@@ -194,7 +188,8 @@ earlier "decided against" note about a projects section.
   and lived there until five. For this line only, he asked Claude to suggest
   wordings (an exception to rule 1); he has not picked one yet. Use his
   chosen wording exactly.
-- `/writing/` and `/projects/` are "..." until he sends content.
+- `/writing/` is "..." until he sends content. He is considering one more
+  section for reading or miscellaneous notes; nothing agreed yet.
 - Check that "Enforce HTTPS" is ticked in the repo's Pages settings.
 
 ## Open decisions (discussed, not agreed: ask first)
