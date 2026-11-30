@@ -158,9 +158,8 @@ scope has to stay accurate: the claim covers the prose, not the code.
 
 - Host on GitHub Pages from the `/docs` folder of the `main` branch of a
   public repository.
-- Domain: **not confirmed.** `dliu.co` was the leading candidate. Ask the
-  owner which domain he registered and at which registrar before creating
-  `CNAME`.
+- Domain: `dnliu.com`, registered at Porkbun. Verified on GitHub. DNS
+  records and `docs/CNAME` are in place.
 - Repository side (you can do this): create `CNAME` containing only the
   domain, for example `dliu.co`. Add `.nojekyll`.
 - Registrar side (the owner does this in his registrar's DNS settings):
