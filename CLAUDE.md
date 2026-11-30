@@ -188,6 +188,15 @@ earlier "decided against" note about a projects section.
   giving them to the owner:
   https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site
 
+## Where things stand (update this as work finishes)
+
+- Homepage first line: the owner wants to add that he was born in Argentina
+  and lived there until five. For this line only, he asked Claude to suggest
+  wordings (an exception to rule 1); he has not picked one yet. Use his
+  chosen wording exactly.
+- `/writing/` and `/projects/` are "..." until he sends content.
+- Check that "Enforce HTTPS" is ticked in the repo's Pages settings.
+
 ## Open decisions (discussed, not agreed: ask first)
 
 - **Debussy-style end titles.** Each essay closes with a second title in
