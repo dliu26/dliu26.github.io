@@ -149,11 +149,11 @@ In this order, as plain paragraphs:
 
 - Very little text. The owner said performance should carry this page, not
   writing.
-- Three plain lines, each followed by an indented list (`margin-left:40px`),
+- Two plain lines, each followed by an indented list (`margin-left:40px`),
   one item per line, in the owner's format "Composer: Work, catalogue
   number" (e.g. "Sergei Rachmaninoff: Piano Concerto No. 3 in D minor,
-  op. 30"): "Performances", "Repertoire",
-  "Currently learning".
+  op. 30"): "Performances" and "Currently
+  learning".
 - Each performance is the owner's line (composer: work), linked to the video
   on YouTube or Vimeo. No embedded players or thumbnails: the owner does not
   want them. Never put video files in the repository.
