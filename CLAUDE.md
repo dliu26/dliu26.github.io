@@ -30,6 +30,18 @@ Do not treat those as decided.
    video or audio files, or anything private.
 6. Commit and push only when asked.
 
+## How the owner works
+
+The owner writes essays in Google Docs and does not write HTML. Claude Code
+does the markup.
+
+- `/publish-essay` turns an exported essay (File > Download > Markdown) into
+  `docs/op<N>/no<N>.html` and links it from the homepage, word for word.
+- `/add-recording` adds a YouTube or Vimeo recording to the piano page.
+- `tools/check_verbatim.py` checks that a page's essay text matches the
+  source exactly. It is a check, not a build step, and it lives outside
+  `docs/`, so it is never served.
+
 ## Look
 
 - White background, black text, the browser's default serif (Times New
