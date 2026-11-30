@@ -26,8 +26,9 @@ Do not treat those as decided.
    `/writing/`). Never link to a `.html` file. To preview locally, run
    `python3 -m http.server -d docs` and open http://localhost:8000.
 3. **No ornamentation.** No headings styled as headers, no rules, boxes,
-   cards, icons, images used as decoration, colour, or animation. (One
-   exception: the `<hr>` under an essay's title, as on danluu.com.) The
+   cards, icons, images used as decoration, colour, or animation. (Two
+   exceptions the owner chose: the `<hr>` under an essay's title, as on
+   danluu.com, and the ⁂ above email and linkedin on the homepage.) The
    reference is danluu.com: the page should look like unstyled HTML.
 4. **Ask before adding anything from "Open decisions".**
 5. **The repository is public.** Never commit unpublished essays, drafts,
@@ -89,7 +90,7 @@ The site lives in `docs/`; GitHub Pages serves only that folder, so this
 file stays off the live site. Paths below are relative to `docs/`.
 
 ```
-index.html          homepage: name, "Human. Based in San Francisco.", "Analyst at Qatalyst Partners.", links to writing, piano, reading, commonplace; then a quote the owner chose (italic, no source); then space, email, linkedin; then the revision date at the very bottom
+index.html          homepage: name, "Human. Based in San Francisco.", "Analyst at Qatalyst Partners.", links to writing, piano, reading, commonplace; then a quote the owner chose (italic, no source); then space, a ⁂ separator, email, linkedin; then the revision date at the very bottom
 writing/index.html  /writing/  the Op. lists
 piano/index.html    /piano/    recordings
 reading/index.html  /reading/ what the owner is reading
@@ -132,7 +133,9 @@ The owner chose this homepage (Nov 2026). Keep it this short.
 
 <blockquote lang="fr"><i>Il ne put comprendre par où il s'était introduit, par où il s'était évadé.</i></blockquote>
 
-<br><br><br><br>
+<br><br>
+
+<p aria-hidden="true">⁂</p>
 
 <p>
 <a href="mailto:danielliu092@gmail.com">email</a><br>
@@ -164,8 +167,9 @@ line with a rule under it, then plain paragraphs of text. Build from
    French, in Ravel's manner) on its own line, in italics. Never choose one
    for him.
 5. For Op. 1 entries only, a borderless two-column table of deal facts:
-   Firm, Company, Round and year, Check, Ownership at entry, Fund size,
-   Outcome, Fund returned. No borders, no header row. Leave a value as "..."
+   Firm, Company, Round and year, Check (the owner dropped ownership,
+   fund size, outcome and fund returned, Nov 2026: not reliably
+   public). No borders, no header row. Leave a value as "..."
    until the owner supplies it with a source. Never fill in figures yourself.
 6. The body: plain `<p>` paragraphs with inline links. Lists as `<ol>` or
    `<ul>`, quotations as `<blockquote>`. A chart or figure only if the owner
