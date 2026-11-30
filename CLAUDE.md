@@ -175,7 +175,8 @@ There is no projects page: the owner removed it (Nov 2026).
 - Host on GitHub Pages from the `/docs` folder of the `main` branch of a
   public repository.
 - Domain: `dnliu.com`, registered at Porkbun. Verified on GitHub. DNS
-  records and `docs/CNAME` are in place.
+  records and `docs/CNAME` are in place. HTTPS is enforced (owner
+  confirmed, Nov 2026).
 - Repository side (you can do this): create `CNAME` containing only the
   domain, for example `dliu.co`. Add `.nojekyll`.
 - Registrar side (the owner does this in his registrar's DNS settings):
@@ -199,7 +200,6 @@ There is no projects page: the owner removed it (Nov 2026).
 - `/writing/` is "..." until he sends content.
 - `/preludes/` (what he is reading or thinking about) is "..."; the entry
   format is not decided yet. Ask him before choosing one.
-- Check that "Enforce HTTPS" is ticked in the repo's Pages settings.
 
 ## Open decisions (discussed, not agreed: ask first)
 
