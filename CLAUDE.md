@@ -88,14 +88,14 @@ The site lives in `docs/`; GitHub Pages serves only that folder, so this
 file stays off the live site. Paths below are relative to `docs/`.
 
 ```
-index.html          homepage: name, "Human. Based in San Francisco.", "Analyst at Qatalyst Partners.", links to writing, piano, reading, commonplace; then a quote the owner chose (italic, no source); then email, linkedin at the bottom
+index.html          homepage: name, "Human. Based in San Francisco.", "Analyst at Qatalyst Partners.", links to writing, piano, reading, commonplace; then a quote the owner chose (italic, no source); then space, email, linkedin; then the revision date at the very bottom
 writing/index.html  /writing/  the Op. lists
 piano/index.html    /piano/    recordings
 reading/index.html  /reading/ what the owner is reading
 commonplace/index.html/commonplace/ whatever the owner is thinking about
 op<N>/no<N>/index.html/op<N>/no<N>/  one essay, built from
                     `templates/essay.html` (outside docs/, never served)
-404.html            plain "Not found" line and a link home
+404.html            link home, then only "– personne." (from the Scarbo epigraph)
 CNAME               the custom domain, one line (see Hosting)
 .nojekyll           empty file, so GitHub Pages serves the files as they are
 ```
@@ -103,6 +103,13 @@ CNAME               the custom domain, one line (see Hosting)
 Every page other than the homepage starts with a link back to `/`
 whose text is the owner's name. There is no `human` link or page: the owner
 removed them (Nov 2026). Do not add them back unless he asks.
+
+## Revision date
+
+The homepage ends with `<p>rev. D.M.YYYY</p>`, the day in digits and the
+month in lowercase Roman numerals (29 November 2026 is `rev. 29.xi.2026`).
+Whenever a commit changes anything in `docs/`, set it to that day's date
+(owner's time zone, America/New_York) in the same commit.
 
 ## Reference: index.html
 
@@ -131,6 +138,8 @@ The owner chose this homepage (Nov 2026). Keep it this short.
 <a href="https://www.linkedin.com/in/danlcyliu/">linkedin</a>
 </p>
 
+<p>rev. 29.xi.2026</p>
+
 ```
 
 The Op. lists live on `/writing/` (currently "..." until the first
@@ -147,6 +156,9 @@ In this order, as plain paragraphs:
 1. Link home (owner's name).
 2. Title in bold at body size.
 3. One line: "Op. 1, No. 1." plus the date, or "Draft."
+3a. If the owner gives one, his tempo marking for the essay (agreed Nov 2026;
+   e.g. in French, in Ravel's manner) on its own line, in italics. Never
+   choose one for him.
 4. For Op. 1 entries only, a borderless two-column table of deal facts:
    Firm, Company, Round and year, Check, Ownership at entry, Fund size,
    Outcome, Fund returned. No borders, no header row. Leave a value as "..."
@@ -216,7 +228,6 @@ There is no projects page: the owner removed it (Nov 2026).
 - **Fixed size for Op. 1**, for example six entries, so the opus is a closed
   set.
 - **A "things I believe" list, an annual letter, a /now page.**
-- **French tempo markings** as per-essay metadata.
 
 ## Decided against
 

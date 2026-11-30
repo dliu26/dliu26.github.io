@@ -16,4 +16,6 @@ Add a performance to `docs/piano/index.html`.
    list has no `<br>`.
 3. No embedded players or thumbnails. Never add video files to the
    repository.
-4. Show the owner the change. Commit and push only when he says so.
+4. Update the revision date at the bottom of `docs/index.html` (see
+   "Revision date" in CLAUDE.md).
+5. Show the owner the change. Commit and push only when he says so.
