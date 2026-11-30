@@ -19,7 +19,7 @@ def from_markdown(s):
     s = "\n".join(lines)
     s = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", s)         # images
     s = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", s)      # links -> text
-    s = re.sub(r"^\s*(#+|>+|[-*+]\s)\s*", "", s, flags=re.M)
+    s = re.sub(r"^\s*(#+|>+|[-*+]\s|\d+[.)]\s)\s*", "", s, flags=re.M)  # headings, quotes, list markers
     s = re.sub(r"\\(.)", r"\1", s)                      # escapes
     s = re.sub(r"(\*\*|\*|__|(?<!\w)_|_(?!\w))", "", s) # emphasis
     return s
@@ -29,6 +29,7 @@ def from_html(s):
     if not m:
         sys.exit("No <!-- essay --> ... <!-- /essay --> markers in the page.")
     s = re.sub(r"<!--.*?-->", " ", m.group(1), flags=re.S)
+    s = re.sub(r"<sup>.*?</sup>", " ", s, flags=re.S)       # footnote refs
     s = re.sub(r"<[^>]+>", " ", s)
     return html.unescape(s)
 

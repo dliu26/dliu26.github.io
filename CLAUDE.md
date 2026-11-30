@@ -26,7 +26,8 @@ Do not treat those as decided.
    `/writing/`). Never link to a `.html` file. To preview locally, run
    `python3 -m http.server -d docs` and open http://localhost:8000.
 3. **No ornamentation.** No headings styled as headers, no rules, boxes,
-   cards, icons, images used as decoration, colour, or animation. The
+   cards, icons, images used as decoration, colour, or animation. (One
+   exception: the `<hr>` under an essay's title, as on danluu.com.) The
    reference is danluu.com: the page should look like unstyled HTML.
 4. **Ask before adding anything from "Open decisions".**
 5. **The repository is public.** Never commit unpublished essays, drafts,
@@ -151,23 +152,30 @@ placeholder until the owner rewrites it (rule 1).
 
 ## Essay page (op<N>/no<N>/index.html)
 
-In this order, as plain paragraphs:
+Laid out like a danluu.com post (owner's request, Nov 2026): a bold title
+line with a rule under it, then plain paragraphs of text. Build from
+`templates/essay.html`. In order:
 
 1. Link home (owner's name).
-2. Title in bold at body size.
-3. One line: "Op. 1, No. 1." plus the date, or "Draft."
-3a. If the owner gives one, his tempo marking for the essay (agreed Nov 2026;
-   e.g. in French, in Ravel's manner) on its own line, in italics. Never
-   choose one for him.
-4. For Op. 1 entries only, a borderless two-column table of deal facts:
-   Firm, Company, Round and year, Check, Ownership at entry, Fund size,
-   Outcome, Fund returned. No borders, no header row. Leave a value as "..."
-   until the owner supplies it with a source. Never fill in figures yourself.
-5. Body paragraphs. Quotations use `<blockquote>`.
-6. Footnotes are numbered links in the text (`[1]`) pointing to numbered
-   notes at the bottom of the page. Every figure in the table gets a note
-   with its source.
-7. A line with a link to all writing (`/writing/`) and the next entry.
+2. `<b>Title</b>` then `<hr>`, as danluu.com does. This rule under the
+   title is the one exception to hard rule 3.
+3. One line: "Op. 1, No. 1." (or "WoO 1.") plus the date, or "Draft."
+4. If the owner gives one, his tempo marking (agreed Nov 2026; e.g. in
+   French, in Ravel's manner) on its own line, in italics. Never choose one
+   for him.
+5. For Op. 1 entries only, a borderless two-column table of deal facts:
+   Firm, Company, Round and year, Check, Ownership at entry, Fund size,
+   Outcome, Fund returned. No borders, no header row. Leave a value as "..."
+   until the owner supplies it with a source. Never fill in figures yourself.
+6. The body: plain `<p>` paragraphs with inline links. Lists as `<ol>` or
+   `<ul>`, quotations as `<blockquote>`. A chart or figure only if the owner
+   supplies it, as `<img>` with alt text, saved next to the page; never
+   decoration.
+7. Footnotes as superscript numbers in the text,
+   `<sup><a href="#fnN" id="rfN">N</a></sup>`, pointing to an `<ol>` of
+   notes at the bottom (`<li id="fnN">`). Every figure in the deal table
+   gets a note with its source.
+8. A line with a link to all writing (`/writing/`) and the next entry.
 
 ## Piano page (/piano/)
 
