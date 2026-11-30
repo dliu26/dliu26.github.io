@@ -14,8 +14,10 @@ def words(text):
 
 def from_markdown(s):
     lines = s.splitlines()
-    while lines and (not lines[0].strip() or lines[0].lstrip().startswith("#")):
-        lines.pop(0)                                    # leading title line
+    while lines and not lines[0].strip():
+        lines.pop(0)
+    if lines and lines[0].lstrip().startswith("# "):
+        lines.pop(0)                                    # the title line only
     s = "\n".join(lines)
     s = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", s)         # images
     s = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", s)      # links -> text
@@ -29,7 +31,8 @@ def from_html(s):
     if not m:
         sys.exit("No <!-- essay --> ... <!-- /essay --> markers in the page.")
     s = re.sub(r"<!--.*?-->", " ", m.group(1), flags=re.S)
-    s = re.sub(r"<sup>.*?</sup>", " ", s, flags=re.S)       # footnote refs
+    s = re.sub(r"<sup>.*?</sup>", " ", s, flags=re.S)        # footnote refs
+    s = re.sub(r"<a[^>]*>\[return\]</a>", " ", s)           # note back-links
     s = re.sub(r"<[^>]+>", " ", s)
     return html.unescape(s)
 

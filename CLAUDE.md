@@ -171,11 +171,22 @@ line with a rule under it, then plain paragraphs of text. Build from
    `<ul>`, quotations as `<blockquote>`. A chart or figure only if the owner
    supplies it, as `<img>` with alt text, saved next to the page; never
    decoration.
-7. Footnotes as superscript numbers in the text,
+7. Section headings, only where the owner wrote them: `<p id="sN"><b>...</b></p>`,
+   bold at body size, numbered only if he numbered them (Andrew Wu's
+   "1.", "2. a." style is fine if that is how he wrote them). If an essay
+   has headings and he wants it, a contents list of them goes above the
+   body, outside the essay markers.
+8. Footnotes as superscript numbers in the text,
    `<sup><a href="#fnN" id="rfN">N</a></sup>`, pointing to an `<ol>` of
-   notes at the bottom (`<li id="fnN">`). Every figure in the deal table
-   gets a note with its source.
-8. A line with a link to all writing (`/writing/`) and the next entry.
+   notes at the bottom (`<li id="fnN">`), each ending with
+   `<a href="#rfN">[return]</a>` as on danluu.com. Every figure in the deal
+   table gets a note with its source.
+9. A last line with the previous and next entries, as on danluu.com:
+   `← <a>previous</a>` and `<a>next</a> →`, or a link to `/writing/` and
+   "(forthcoming)" where there is none yet.
+
+References the owner likes for essay layout: danluu.com/bug-blind/ and
+andrewwu.substack.com/p/openai-and-navier-stokes.
 
 ## Piano page (/piano/)
 
