@@ -8,8 +8,8 @@ Add a performance to `docs/piano/index.html`.
 1. From $ARGUMENTS, take the YouTube or Vimeo link and the owner's line. If
    either is missing, ask for it. Use his line exactly as written (hard
    rule 1).
-2. Add it as the first line of the list under "Performances" (newest first
-   unless the owner says otherwise):
+2. Add it to the list under "Performances" where the owner says (it is in
+   the order he chose, not by date; ask if unsure):
    `<a href="LINK">LINE</a><br>`. Drop tracking or start-time parameters
    from the link unless the owner asks to keep them. The last line in the
    list has no `<br>`.
