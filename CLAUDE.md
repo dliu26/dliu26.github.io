@@ -79,8 +79,9 @@ The site lives in `docs/`; GitHub Pages serves only that folder, so this
 file stays off the live site. Paths below are relative to `docs/`.
 
 ```
-index.html          homepage: name, "Human.", links to writing, piano, projects, email, linkedin
+index.html          homepage: name, "Human.", links to writing, piano, projects, quotes; then email, linkedin
 writing.html        the Op. lists
+quotes.html         the owner's favourite quotes
 projects.html       projects, one line each (placeholder until the owner writes it)
 piano.html          recordings
 op1/no1.html        essays: one file per entry, op<N>/no<N>.html
@@ -105,7 +106,8 @@ The owner chose this homepage (Nov 2026). Keep it this short.
 <p>
 <a href="writing.html">writing</a><br>
 <a href="piano.html">piano</a><br>
-<a href="projects.html">projects</a>
+<a href="projects.html">projects</a><br>
+<a href="quotes.html">quotes</a>
 </p>
 
 <p>
@@ -147,6 +149,13 @@ In this order, as plain paragraphs:
 - Videos are hosted on YouTube or Vimeo and embedded with their standard
   embed code. Never put video files in the repository.
 - A "Bookings:" line with the email link.
+
+## Quotes page (quotes.html)
+
+The owner's favourite quotes, newest first unless he says otherwise. Each
+is a `<blockquote>` with the quote exactly as he gives it, then `<p>` with
+who said it, as he gives it. Never pick, trim, correct or attribute quotes
+yourself.
 
 ## Projects page (projects.html)
 
