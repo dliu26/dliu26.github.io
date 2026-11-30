@@ -70,6 +70,12 @@ Writing is numbered like a composer's catalogue.
 - Op. 1: "Hero investments", the fund-defining investments in venture,
   one investment per entry.
 - Op. 2: deep dives, one startup or one category of startups per entry.
+- **WoO** ("works without opus", agreed Nov 2026): free-form essays that
+  belong to no series. Numbered WoO 1, WoO 2, ...; files at
+  `woo/no<N>/index.html` (`/woo/no1/`). Listed on `/writing/` after the
+  Op. lists, under a plain "WoO" line, as `WoO 1 &nbsp;<a href="/woo/no1/">Title</a>`.
+  Their pages say "WoO 1." plus the date in place of "Op. 1, No. 1." and
+  have no deal table.
 - Published entries are links. Unpublished entries are plain text followed by
   "(forthcoming)".
 - The three Op. 1 titles in the reference below (Accel and Facebook, Sequoia
@@ -82,9 +88,10 @@ The site lives in `docs/`; GitHub Pages serves only that folder, so this
 file stays off the live site. Paths below are relative to `docs/`.
 
 ```
-index.html          homepage: name, "Human. Based in San Francisco.", "Analyst at Qatalyst Partners.", links to writing, piano; then a quote the owner chose (italic, no source); then email, linkedin at the bottom
+index.html          homepage: name, "Human. Based in San Francisco.", "Analyst at Qatalyst Partners.", links to writing, piano, preludes; then a quote the owner chose (italic, no source); then email, linkedin at the bottom
 writing/index.html  /writing/  the Op. lists
 piano/index.html    /piano/    recordings
+preludes/index.html /preludes/ what the owner is reading or thinking about
 op<N>/no<N>/index.html/op<N>/no<N>/  one essay, built from
                     `templates/essay.html` (outside docs/, never served)
 404.html            plain "Not found" line and a link home
@@ -109,7 +116,8 @@ The owner chose this homepage (Nov 2026). Keep it this short.
 
 <p>
 <a href="/writing/">writing</a><br>
-<a href="/piano/">piano</a>
+<a href="/piano/">piano</a><br>
+<a href="/preludes/">preludes</a>
 </p>
 
 <blockquote lang="fr"><i>Il ne put comprendre par où il s'était introduit, par où il s'était évadé.</i></blockquote>
@@ -188,8 +196,9 @@ There is no projects page: the owner removed it (Nov 2026).
   and lived there until five. For this line only, he asked Claude to suggest
   wordings (an exception to rule 1); he has not picked one yet. Use his
   chosen wording exactly.
-- `/writing/` is "..." until he sends content. He is considering one more
-  section for reading or miscellaneous notes; nothing agreed yet.
+- `/writing/` is "..." until he sends content.
+- `/preludes/` (what he is reading or thinking about) is "..."; the entry
+  format is not decided yet. Ask him before choosing one.
 - Check that "Enforce HTTPS" is ticked in the repo's Pages settings.
 
 ## Open decisions (discussed, not agreed: ask first)
@@ -202,8 +211,6 @@ There is no projects page: the owner removed it (Nov 2026).
 - **A recording on the homepage** instead of only a link to the piano page.
 - **Fixed size for Op. 1**, for example six entries, so the opus is a closed
   set.
-- **WoO section** ("works without opus") for coding projects and pieces
-  outside a series.
 - **A "things I believe" list, an annual letter, a /now page.**
 - **French tempo markings** as per-essay metadata.
 
@@ -219,3 +226,7 @@ There is no projects page: the owner removed it (Nov 2026).
 - Every figure in an essay table has a source note.
 - The site loads at the custom domain over HTTPS, with and without `www`.
 - Pages read correctly on a phone.
+## Preludes page (/preludes/)
+
+What the owner is reading or thinking about, in his words. Format not
+decided yet: ask before choosing one.

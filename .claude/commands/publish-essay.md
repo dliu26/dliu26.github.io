@@ -14,9 +14,10 @@ typo for the owner and leave it as written.
    footnotes. If he pastes text instead, save it to a scratch file outside
    the repo so the checker in step 6 has a source.
 2. Ask for anything you need that the essay does not state: which Op. and
-   No., the title, and the date (or "Draft."). Read `docs/writing/index.html` to see
+   No. (or WoO and number, for a free-form essay outside any series; see
+   "Catalogue scheme" in CLAUDE.md), the title, and the date (or "Draft."). Read `docs/writing/index.html` to see
    the existing entries.
-3. Create `docs/op<N>/no<N>/index.html`, copying the structure of
+3. Create `docs/op<N>/no<N>/index.html` (or `docs/woo/no<N>/index.html`), copying the structure of
    `templates/essay.html` and following "Essay page" in CLAUDE.md. Put the body
    and the notes between `<!-- essay -->` and `<!-- /essay -->`.
 4. Markup only: each paragraph in `<p>`; italics `<i>`; bold `<b>`; links
