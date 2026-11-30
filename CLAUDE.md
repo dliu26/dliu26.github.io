@@ -148,7 +148,8 @@ In this order, as plain paragraphs:
 ## Piano page (/piano/)
 
 - Very little text. The owner said performance should carry this page, not
-  writing.
+  writing. Under the title, one line in his words: "Professional solo and
+  chamber pianist."
 - Two plain lines, each followed by an indented list (`margin-left:40px`),
   one item per line, in the owner's format "Composer: Work, catalogue
   number" (surname only, e.g. "Rachmaninoff: Piano Concerto No. 3 in D minor,
