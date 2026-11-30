@@ -88,11 +88,11 @@ The site lives in `docs/`; GitHub Pages serves only that folder, so this
 file stays off the live site. Paths below are relative to `docs/`.
 
 ```
-index.html          homepage: name, "Human. Based in San Francisco.", "Analyst at Qatalyst Partners.", links to writing, piano, preludes, commonplace; then a quote the owner chose (italic, no source); then email, linkedin at the bottom
+index.html          homepage: name, "Human. Based in San Francisco.", "Analyst at Qatalyst Partners.", links to writing, piano, reading, commonplace; then a quote the owner chose (italic, no source); then email, linkedin at the bottom
 writing/index.html  /writing/  the Op. lists
 piano/index.html    /piano/    recordings
-preludes/index.html /preludes/ what the owner is reading or thinking about
-commonplace/index.html/commonplace/ passages the owner copies out
+reading/index.html  /reading/ what the owner is reading
+commonplace/index.html/commonplace/ whatever the owner is thinking about
 op<N>/no<N>/index.html/op<N>/no<N>/  one essay, built from
                     `templates/essay.html` (outside docs/, never served)
 404.html            plain "Not found" line and a link home
@@ -118,7 +118,7 @@ The owner chose this homepage (Nov 2026). Keep it this short.
 <p>
 <a href="/writing/">writing</a><br>
 <a href="/piano/">piano</a><br>
-<a href="/preludes/">preludes</a><br>
+<a href="/reading/">reading</a><br>
 <a href="/commonplace/">commonplace</a>
 </p>
 
@@ -200,9 +200,8 @@ There is no projects page: the owner removed it (Nov 2026).
   wordings (an exception to rule 1); he has not picked one yet. Use his
   chosen wording exactly.
 - `/writing/` is "..." until he sends content.
-- `/preludes/` and `/commonplace/` are "...". Preludes' entry format is
-  not decided; the entry
-  format is not decided yet. Ask him before choosing one.
+- `/reading/` and `/commonplace/` are "...". Their entry formats are not
+  decided yet; ask him before choosing one.
 
 ## Open decisions (discussed, not agreed: ask first)
 
@@ -229,14 +228,14 @@ There is no projects page: the owner removed it (Nov 2026).
 - Every figure in an essay table has a source note.
 - The site loads at the custom domain over HTTPS, with and without `www`.
 - Pages read correctly on a phone.
-## Preludes page (/preludes/)
+## Reading page (/reading/)
 
-What the owner is reading or thinking about, in his words. Format not
+What the owner is reading, one item per line, in his words. Format not
 decided yet: ask before choosing one.
 
 ## Commonplace page (/commonplace/)
 
-A commonplace book: passages the owner copies out from what he reads. Each
-is a `<blockquote>` with the text exactly as he gives it, then `<p>` with
-the source as he gives it. Never pick, trim, correct or attribute passages
-yourself.
+Whatever the owner is thinking about, in his own words (rule 1). Short,
+informal, unnumbered; formal essays go on /writing/. If he includes a
+passage from someone else, it goes in a `<blockquote>` exactly as he gives
+it, with the source as he gives it.
