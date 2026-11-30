@@ -90,7 +90,7 @@ The site lives in `docs/`; GitHub Pages serves only that folder, so this
 file stays off the live site. Paths below are relative to `docs/`.
 
 ```
-index.html          homepage: name, "Human. Based in San Francisco.", "Analyst at Qatalyst Partners.", links to writing, piano, reading, commonplace; then a quote the owner chose (italic, no source); then space, an `<hr>` line, email, linkedin; then the revision date at the very bottom
+index.html          homepage: name, "Human. Based in San Francisco.", "Analyst at Qatalyst Partners.", links to writing, piano, reading, commonplace; then a quote the owner chose (italic, no source); then a footer pinned to the bottom of the screen: an `<hr>` line, email, linkedin, the revision date
 writing/index.html  /writing/  the Op. lists
 piano/index.html    /piano/    recordings
 reading/index.html  /reading/ what the owner is reading
@@ -115,9 +115,11 @@ Whenever a commit changes anything in `docs/`, set it to that day's date
 
 ## Reference: index.html
 
-The owner chose this homepage (Nov 2026). Keep it this short.
+The owner chose this homepage (Nov 2026). Keep it this short. Head style:
+`body{max-width:45em;margin:0 8px;display:flex;flex-direction:column;min-height:100vh;min-height:100svh}footer{margin-top:auto}`
 
 ```html
+<main>
 <p><b>Daniel Liu</b></p>
 
 <p>Human. Based in San Francisco.</p>
@@ -132,9 +134,9 @@ The owner chose this homepage (Nov 2026). Keep it this short.
 </p>
 
 <blockquote lang="fr"><i>Il ne put comprendre par où il s'était introduit, par où il s'était évadé.</i></blockquote>
+</main>
 
-<br><br>
-
+<footer>
 <hr>
 
 <p>
@@ -143,7 +145,7 @@ The owner chose this homepage (Nov 2026). Keep it this short.
 </p>
 
 <p>rev. 29.xi.2026</p>
-
+</footer>
 ```
 
 The Op. lists live on `/writing/` (currently "..." until the first
