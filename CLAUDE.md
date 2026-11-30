@@ -155,7 +155,8 @@ In this order, as plain paragraphs:
   op. 30"): "Performances" and "Currently
   learning".
 - Each performance is the owner's line (composer: work), linked to the video
-  on YouTube or Vimeo. No embedded players or thumbnails: the owner does not
+  on YouTube or Vimeo, opening in a new tab (`target="_blank"
+  rel="noopener"`). No embedded players or thumbnails: the owner does not
   want them. Never put video files in the repository.
 
 ## Projects page (/projects/)

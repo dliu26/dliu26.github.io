@@ -10,7 +10,8 @@ Add a performance to `docs/piano/index.html`.
    rule 1).
 2. Add it to the list under "Performances" where the owner says (it is in
    the order he chose, not by date; ask if unsure):
-   `<a href="LINK">LINE</a><br>`. Drop tracking or start-time parameters
+   `<a href="LINK" target="_blank" rel="noopener">LINE</a><br>`, so it
+   opens in a new tab. Drop tracking or start-time parameters
    from the link unless the owner asks to keep them. The last line in the
    list has no `<br>`.
 3. No embedded players or thumbnails. Never add video files to the
