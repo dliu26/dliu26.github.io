@@ -63,6 +63,9 @@ Writing is numbered like a composer's catalogue.
 
 ## Files
 
+The site lives in `docs/`; GitHub Pages serves only that folder, so this
+file stays off the live site. Paths below are relative to `docs/`.
+
 ```
 index.html          homepage
 human.html          the authorship statement
@@ -153,7 +156,8 @@ scope has to stay accurate: the claim covers the prose, not the code.
 
 ## Hosting and domain
 
-- Host on GitHub Pages from the `main` branch root of a public repository.
+- Host on GitHub Pages from the `/docs` folder of the `main` branch of a
+  public repository.
 - Domain: **not confirmed.** `dliu.co` was the leading candidate. Ask the
   owner which domain he registered and at which registrar before creating
   `CNAME`.
