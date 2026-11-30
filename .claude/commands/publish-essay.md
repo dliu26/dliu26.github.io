@@ -14,23 +14,24 @@ typo for the owner and leave it as written.
    footnotes. If he pastes text instead, save it to a scratch file outside
    the repo so the checker in step 6 has a source.
 2. Ask for anything you need that the essay does not state: which Op. and
-   No., the title, and the date (or "Draft."). Read `docs/writing.html` to see
+   No., the title, and the date (or "Draft."). Read `docs/writing/index.html` to see
    the existing entries.
-3. Create `docs/op<N>/no<N>.html`, copying the structure of
-   `templates/essay.html` (fix its relative links for the new folder depth) and following "Essay page" in CLAUDE.md. Put the body
+3. Create `docs/op<N>/no<N>/index.html`, copying the structure of
+   `templates/essay.html` and following "Essay page" in CLAUDE.md. Put the body
    and the notes between `<!-- essay -->` and `<!-- /essay -->`.
 4. Markup only: each paragraph in `<p>`; italics `<i>`; bold `<b>`; links
    `<a href>`; quotations `<blockquote>`; footnotes as `[n]` links to
    numbered notes at the bottom. Escape `&`, `<` and `>` as entities. The
    deal table (Op. 1 only) gets only figures the owner supplied with a
    source; every other value stays "...".
-5. In `docs/writing.html`, add or link this entry in the Op. list format
+5. In `docs/writing/index.html`, add or link this entry in the Op. list format
    from CLAUDE.md, replacing the "..." placeholder if it is still there.
    Change nothing else. Confirm the Op. description text with the owner;
    never write it yourself.
-6. Run `python3 tools/check_verbatim.py <source file> docs/op<N>/no<N>.html`.
+6. Run `python3 tools/check_verbatim.py <source file> docs/op<N>/no<N>/index.html`.
    Fix the markup until it passes. The only acceptable differences are
    source notes the owner supplied separately, and you must name them.
 7. Tell the owner which files changed, any suspected typos, and anything
-   left as "...". On a Mac, offer to `open` the page so he can read it.
+   left as "...". Offer a local preview: `python3 -m http.server -d docs`,
+   then http://localhost:8000/op<N>/no<N>/.
    Commit and push only when he says so.

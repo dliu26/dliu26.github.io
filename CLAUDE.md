@@ -20,8 +20,11 @@ Do not treat those as decided.
    if asked for "a first pass". Say that this rule exists and ask the owner
    to confirm before breaking it.
 2. **Plain HTML only.** No frameworks, no build step, no JavaScript, no web
-   fonts, no CSS files. Hand-written `.html` files that work when opened
-   directly in a browser.
+   fonts, no CSS files. Hand-written `.html` files. Clean URLs like danluu.com: each
+   page is a folder with an `index.html` (`docs/writing/index.html` is
+   served at `dnliu.com/writing/`), and links are root-relative (`/`,
+   `/writing/`). Never link to a `.html` file. To preview locally, run
+   `python3 -m http.server -d docs` and open http://localhost:8000.
 3. **No ornamentation.** No headings styled as headers, no rules, boxes,
    cards, icons, images used as decoration, colour, or animation. The
    reference is danluu.com: the page should look like unstyled HTML.
@@ -36,7 +39,7 @@ The owner writes essays in Google Docs and does not write HTML. Claude Code
 does the markup.
 
 - `/publish-essay` turns an exported essay (File > Download > Markdown) into
-  `docs/op<N>/no<N>.html` and links it from `writing.html`, word for word.
+  `docs/op<N>/no<N>/index.html` and links it from `/writing/`, word for word.
 - `/add-recording` adds a YouTube or Vimeo recording to the piano page.
 - `tools/check_verbatim.py` checks that a page's essay text matches the
   source exactly. It is a check, not a build step, and it lives outside
@@ -80,18 +83,18 @@ file stays off the live site. Paths below are relative to `docs/`.
 
 ```
 index.html          homepage: name, "Human.", links to writing, piano, projects, quotes; then email, linkedin
-writing.html        the Op. lists
-quotes.html         the owner's favourite quotes
-projects.html       projects, one line each (placeholder until the owner writes it)
-piano.html          recordings
-op<N>/no<N>.html    essays, one file per entry, built from
+writing/index.html  /writing/  the Op. lists
+piano/index.html    /piano/    recordings
+projects/index.html /projects/ projects
+quotes/index.html   /quotes/   the owner's favourite quotes
+op<N>/no<N>/index.html/op<N>/no<N>/  one essay, built from
                     `templates/essay.html` (outside docs/, never served)
 404.html            plain "Not found" line and a link home
 CNAME               the custom domain, one line (see Hosting)
 .nojekyll           empty file, so GitHub Pages serves the files as they are
 ```
 
-Every page other than the homepage starts with a link back to `index.html`
+Every page other than the homepage starts with a link back to `/`
 whose text is the owner's name. There is no `human` link or page: the owner
 removed them (Nov 2026). Do not add them back unless he asks.
 
@@ -105,10 +108,10 @@ The owner chose this homepage (Nov 2026). Keep it this short.
 <p>Human.</p>
 
 <p>
-<a href="writing.html">writing</a><br>
-<a href="piano.html">piano</a><br>
-<a href="projects.html">projects</a><br>
-<a href="quotes.html">quotes</a>
+<a href="/writing/">writing</a><br>
+<a href="/piano/">piano</a><br>
+<a href="/projects/">projects</a><br>
+<a href="/quotes/">quotes</a>
 </p>
 
 <p>
@@ -118,14 +121,14 @@ The owner chose this homepage (Nov 2026). Keep it this short.
 
 ```
 
-The Op. lists live on `writing.html` (currently "..." until the first
+The Op. lists live on `/writing/` (currently "..." until the first
 essay is published): each Op. as a paragraph, then its
 entries indented with `style="margin-left:40px"`, one per line:
-`No. 1 &nbsp;<a href="op1/no1.html">Title</a>` when published, or
+`No. 1 &nbsp;<a href="/op1/no1/">Title</a>` when published, or
 `No. 2 &nbsp;Title (forthcoming)` when not. All visible text there is
 placeholder until the owner rewrites it (rule 1).
 
-## Essay page (op<N>/no<N>.html)
+## Essay page (op<N>/no<N>/index.html)
 
 In this order, as plain paragraphs:
 
@@ -140,9 +143,9 @@ In this order, as plain paragraphs:
 6. Footnotes are numbered links in the text (`[1]`) pointing to numbered
    notes at the bottom of the page. Every figure in the table gets a note
    with its source.
-7. A line with a link to all writing (`writing.html`) and the next entry.
+7. A line with a link to all writing (`/writing/`) and the next entry.
 
-## Piano page (piano.html)
+## Piano page (/piano/)
 
 - Mostly video, very little text. The owner said performance should carry
   this page, not writing.
@@ -151,14 +154,14 @@ In this order, as plain paragraphs:
 - Videos are hosted on YouTube or Vimeo and embedded with their standard
   embed code. Never put video files in the repository.
 
-## Quotes page (quotes.html)
+## Quotes page (/quotes/)
 
 The owner's favourite quotes, newest first unless he says otherwise. Each
 is a `<blockquote>` with the quote exactly as he gives it, then `<p>` with
 who said it, as he gives it. Never pick, trim, correct or attribute quotes
 yourself.
 
-## Projects page (projects.html)
+## Projects page (/projects/)
 
 One line per project, written by the owner, each with a link. The owner
 asked for this page and its homepage link in Nov 2026, which replaces the

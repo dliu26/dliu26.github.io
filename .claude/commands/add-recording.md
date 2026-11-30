@@ -3,7 +3,7 @@ description: Add a recording to the piano page
 argument-hint: [YouTube or Vimeo link] [piece, venue, year in the owner's words]
 ---
 
-Add a recording to `docs/piano.html`.
+Add a recording to `docs/piano/index.html`.
 
 1. From $ARGUMENTS, take the YouTube or Vimeo link and the owner's line
    (piece, venue, year). If either is missing, ask for it. Use his line
