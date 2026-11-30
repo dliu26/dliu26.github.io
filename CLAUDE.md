@@ -28,7 +28,7 @@ Do not treat those as decided.
 3. **No ornamentation.** No headings styled as headers, no rules, boxes,
    cards, icons, images used as decoration, colour, or animation. (Two
    exceptions the owner chose: the `<hr>` under an essay's title, as on
-   danluu.com, and the ⁂ above email and linkedin on the homepage.) The
+   danluu.com, and the `<hr>` above email and linkedin on the homepage.) The
    reference is danluu.com: the page should look like unstyled HTML.
 4. **Ask before adding anything from "Open decisions".**
 5. **The repository is public.** Never commit unpublished essays, drafts,
@@ -90,7 +90,7 @@ The site lives in `docs/`; GitHub Pages serves only that folder, so this
 file stays off the live site. Paths below are relative to `docs/`.
 
 ```
-index.html          homepage: name, "Human. Based in San Francisco.", "Analyst at Qatalyst Partners.", links to writing, piano, reading, commonplace; then a quote the owner chose (italic, no source); then space, a ⁂ separator, email, linkedin; then the revision date at the very bottom
+index.html          homepage: name, "Human. Based in San Francisco.", "Analyst at Qatalyst Partners.", links to writing, piano, reading, commonplace; then a quote the owner chose (italic, no source); then space, an `<hr>` line, email, linkedin; then the revision date at the very bottom
 writing/index.html  /writing/  the Op. lists
 piano/index.html    /piano/    recordings
 reading/index.html  /reading/ what the owner is reading
@@ -135,7 +135,7 @@ The owner chose this homepage (Nov 2026). Keep it this short.
 
 <br><br>
 
-<p aria-hidden="true">⁂</p>
+<hr>
 
 <p>
 <a href="mailto:danielliu092@gmail.com">email</a><br>
