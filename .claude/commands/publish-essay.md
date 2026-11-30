@@ -17,16 +17,17 @@ typo for the owner and leave it as written.
    No., the title, and the date (or "Draft."). Read `docs/writing.html` to see
    the existing entries.
 3. Create `docs/op<N>/no<N>.html`, copying the structure of
-   `docs/op1/no1.html` and following "Essay page" in CLAUDE.md. Put the body
+   `templates/essay.html` (fix its relative links for the new folder depth) and following "Essay page" in CLAUDE.md. Put the body
    and the notes between `<!-- essay -->` and `<!-- /essay -->`.
 4. Markup only: each paragraph in `<p>`; italics `<i>`; bold `<b>`; links
    `<a href>`; quotations `<blockquote>`; footnotes as `[n]` links to
    numbered notes at the bottom. Escape `&`, `<` and `>` as entities. The
    deal table (Op. 1 only) gets only figures the owner supplied with a
    source; every other value stays "...".
-5. In `docs/writing.html`, make this entry a link to the new page. Change
-   nothing else there. If the entry is not listed, ask the owner before
-   adding it.
+5. In `docs/writing.html`, add or link this entry in the Op. list format
+   from CLAUDE.md, replacing the "..." placeholder if it is still there.
+   Change nothing else. Confirm the Op. description text with the owner;
+   never write it yourself.
 6. Run `python3 tools/check_verbatim.py <source file> docs/op<N>/no<N>.html`.
    Fix the markup until it passes. The only acceptable differences are
    source notes the owner supplied separately, and you must name them.

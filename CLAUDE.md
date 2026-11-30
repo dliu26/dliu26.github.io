@@ -84,7 +84,8 @@ writing.html        the Op. lists
 quotes.html         the owner's favourite quotes
 projects.html       projects, one line each (placeholder until the owner writes it)
 piano.html          recordings
-op1/no1.html        essays: one file per entry, op<N>/no<N>.html
+op<N>/no<N>.html    essays, one file per entry, built from
+                    `templates/essay.html` (outside docs/, never served)
 404.html            plain "Not found" line and a link home
 CNAME               the custom domain, one line (see Hosting)
 .nojekyll           empty file, so GitHub Pages serves the files as they are
@@ -117,7 +118,8 @@ The owner chose this homepage (Nov 2026). Keep it this short.
 
 ```
 
-The Op. lists live on `writing.html`: each Op. as a paragraph, then its
+The Op. lists live on `writing.html` (currently "..." until the first
+essay is published): each Op. as a paragraph, then its
 entries indented with `style="margin-left:40px"`, one per line:
 `No. 1 &nbsp;<a href="op1/no1.html">Title</a>` when published, or
 `No. 2 &nbsp;Title (forthcoming)` when not. All visible text there is
@@ -148,7 +150,6 @@ In this order, as plain paragraphs:
   owner), then the embedded video.
 - Videos are hosted on YouTube or Vimeo and embedded with their standard
   embed code. Never put video files in the repository.
-- A "Bookings:" line with the email link.
 
 ## Quotes page (quotes.html)
 

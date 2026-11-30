@@ -12,8 +12,8 @@ Add a recording to `docs/piano.html`.
    - YouTube: `<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="LINE" allowfullscreen></iframe>`
    - Vimeo: `<iframe width="560" height="315" src="https://player.vimeo.com/video/VIDEO_ID" title="LINE" allowfullscreen></iframe>`
    Add `style="max-width:100%"` so it fits on a phone.
-3. Put `<p>LINE</p>` and then the iframe above the "Bookings:" line, newest
-   first unless the owner says otherwise. If an empty placeholder block with
-   a `TODO(owner)` comment is still there, replace it.
+3. Put `<p>LINE</p>` and then the iframe after the page title, newest
+   first unless the owner says otherwise. Replace the "..." placeholder if
+   it is still there.
 4. Never add video files to the repository.
 5. Show the owner the change. Commit and push only when he says so.
