@@ -82,7 +82,7 @@ The site lives in `docs/`; GitHub Pages serves only that folder, so this
 file stays off the live site. Paths below are relative to `docs/`.
 
 ```
-index.html          homepage: name, "Human. Based in San Francisco.", links to writing, piano, projects, quotes; then email, linkedin; then a quote the owner chose
+index.html          homepage: name, "Human. Based in San Francisco.", links to writing, piano, projects, quotes; then a quote the owner chose; then email, linkedin at the bottom
 writing/index.html  /writing/  the Op. lists
 piano/index.html    /piano/    recordings
 projects/index.html /projects/ projects
@@ -114,13 +114,13 @@ The owner chose this homepage (Nov 2026). Keep it this short.
 <a href="/quotes/">quotes</a>
 </p>
 
+<blockquote lang="fr">Il ne put comprendre par où il s'était introduit, par où il s'était évadé.<br>
+<span lang="en">aloysius bertrand</span></blockquote>
+
 <p>
 <a href="mailto:danielliu092@gmail.com">email</a><br>
 <a href="https://www.linkedin.com/in/danlcyliu/">linkedin</a>
 </p>
-
-<blockquote lang="fr">Il ne put comprendre par où il s'était introduit, par où il s'était évadé.<br>
-<span lang="en">aloysius bertrand</span></blockquote>
 
 ```
 
