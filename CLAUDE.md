@@ -26,9 +26,9 @@ Do not treat those as decided.
    `/writing/`). Never link to a `.html` file. To preview locally, run
    `python3 -m http.server -d docs` and open http://localhost:8000.
 3. **No ornamentation.** No headings styled as headers, no rules, boxes,
-   cards, icons, images used as decoration, colour, or animation. (Two
-   exceptions the owner chose: the `<hr>` under an essay's title, as on
-   danluu.com, and the `<hr>` above email and linkedin on the homepage.) The
+   cards, icons, images used as decoration, colour, or animation. (One
+   exception the owner chose: the `<hr>` under an essay's title, as on
+   danluu.com.) The
    reference is danluu.com: the page should look like unstyled HTML.
 4. **Ask before adding anything from "Open decisions".**
 5. **The repository is public.** Never commit unpublished essays, drafts,
@@ -90,7 +90,7 @@ The site lives in `docs/`; GitHub Pages serves only that folder, so this
 file stays off the live site. Paths below are relative to `docs/`.
 
 ```
-index.html          homepage: name, "Human. Based in San Francisco.", "Analyst at Qatalyst Partners.", links to writing, piano, reading, commonplace; then a quote the owner chose (italic, no source); then a footer pinned to the bottom of the screen: an `<hr>` line, email, linkedin, the revision date
+index.html          homepage: name, "Human. Based in San Francisco.", "Analyst at Qatalyst Partners.", links to writing, piano, reading, commonplace; then a quote the owner chose (italic, no source); then a footer pinned to the bottom of the screen: email, linkedin, the revision date
 writing/index.html  /writing/  the Op. lists
 piano/index.html    /piano/    recordings
 reading/index.html  /reading/ what the owner is reading
@@ -137,8 +137,6 @@ The owner chose this homepage (Nov 2026). Keep it this short. Head style:
 </main>
 
 <footer>
-<hr>
-
 <p>
 <a href="mailto:danielliu092@gmail.com">email</a><br>
 <a href="https://www.linkedin.com/in/danlcyliu/">linkedin</a>
