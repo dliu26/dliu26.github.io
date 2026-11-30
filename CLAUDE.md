@@ -151,7 +151,7 @@ In this order, as plain paragraphs:
   writing.
 - Two plain lines, each followed by an indented list (`margin-left:40px`),
   one item per line, in the owner's format "Composer: Work, catalogue
-  number" (e.g. "Sergei Rachmaninoff: Piano Concerto No. 3 in D minor,
+  number" (surname only, e.g. "Rachmaninoff: Piano Concerto No. 3 in D minor,
   op. 30"): "Performances" and "Currently
   learning".
 - Each performance is the owner's line (composer: work), linked to the video
