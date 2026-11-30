@@ -124,6 +124,8 @@ The owner chose this homepage (Nov 2026). Keep it this short.
 
 <blockquote lang="fr"><i>Il ne put comprendre par où il s'était introduit, par où il s'était évadé.</i></blockquote>
 
+<br><br><br><br>
+
 <p>
 <a href="mailto:danielliu092@gmail.com">email</a><br>
 <a href="https://www.linkedin.com/in/danlcyliu/">linkedin</a>
