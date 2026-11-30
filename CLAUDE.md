@@ -79,9 +79,9 @@ The site lives in `docs/`; GitHub Pages serves only that folder, so this
 file stays off the live site. Paths below are relative to `docs/`.
 
 ```
-index.html          homepage: name, "Human.", links to writing, piano, email
+index.html          homepage: name, "Human.", links to writing, piano, projects, email
 writing.html        the Op. lists
-human.html          the authorship statement
+projects.html       projects, one line each (placeholder until the owner writes it)
 piano.html          recordings
 op1/no1.html        essays: one file per entry, op<N>/no<N>.html
 404.html            plain "Not found" line and a link home
@@ -90,7 +90,8 @@ CNAME               the custom domain, one line (see Hosting)
 ```
 
 Every page other than the homepage starts with a link back to `index.html`
-whose text is the owner's name, and ends with the link `human`.
+whose text is the owner's name. There is no `human` link or page: the owner
+removed them (Nov 2026). Do not add them back unless he asks.
 
 ## Reference: index.html
 
@@ -104,10 +105,10 @@ The owner chose this homepage (Nov 2026). Keep it this short.
 <p>
 <a href="writing.html">writing</a><br>
 <a href="piano.html">piano</a><br>
+<a href="projects.html">projects</a><br>
 <a href="mailto:danielliu092@gmail.com">email</a>
 </p>
 
-<p><a href="human.html">human</a></p>
 ```
 
 The Op. lists live on `writing.html`: each Op. as a paragraph, then its
@@ -132,7 +133,6 @@ In this order, as plain paragraphs:
    notes at the bottom of the page. Every figure in the table gets a note
    with its source.
 7. A line with a link to all writing (`writing.html`) and the next entry.
-8. The `human` link.
 
 ## Piano page (piano.html)
 
@@ -142,14 +142,13 @@ In this order, as plain paragraphs:
   owner), then the embedded video.
 - Videos are hosted on YouTube or Vimeo and embedded with their standard
   embed code. Never put video files in the repository.
-- A "Bookings:" line with the email link, then the `human` link.
+- A "Bookings:" line with the email link.
 
-## Human page (human.html)
+## Projects page (projects.html)
 
-A short statement that the owner wrote the site's text himself and that the
-HTML was built with AI help. The current wording was drafted by an AI as a
-placeholder. The owner must replace it with his own words before launch. The
-scope has to stay accurate: the claim covers the prose, not the code.
+One line per project, written by the owner, each with a link. The owner
+asked for this page and its homepage link in Nov 2026, which replaces the
+earlier "decided against" note about a projects section.
 
 ## Hosting and domain
 
@@ -188,15 +187,13 @@ scope has to stay accurate: the claim covers the prose, not the code.
 
 ## Decided against
 
-- A projects section before there are two or three projects to list.
 - Tags, categories, archives by date, or anything that implies volume.
 - Music notation or other images as decoration.
-- A prominent "no AI" badge or preface. The statement stays a quiet link.
+- A prominent "no AI" badge or preface.
 
 ## Before launch
 
 - No placeholder text or `TODO(owner)` comment remains.
-- The human statement is in the owner's own words.
 - Every figure in an essay table has a source note.
 - The site loads at the custom domain over HTTPS, with and without `www`.
 - Pages read correctly on a phone.
