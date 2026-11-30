@@ -105,7 +105,10 @@ The owner chose this homepage (Nov 2026). Keep it this short.
 <p>
 <a href="writing.html">writing</a><br>
 <a href="piano.html">piano</a><br>
-<a href="projects.html">projects</a><br>
+<a href="projects.html">projects</a>
+</p>
+
+<p>
 <a href="mailto:danielliu092@gmail.com">email</a><br>
 <a href="https://www.linkedin.com/in/danlcyliu/">linkedin</a>
 </p>
