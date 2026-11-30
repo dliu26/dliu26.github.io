@@ -54,9 +54,6 @@ does the markup.
   margins. Nothing is centred.
 - The only CSS on the whole site is one rule that caps line length:
   `body{max-width:45em}`. Put it in a `<style>` tag in each page's head.
-  The one exception is the inline style on video embeds
-  (`border:0;max-width:100%;height:auto;aspect-ratio:16/9`), which keeps
-  them 16:9 and inside a phone screen.
 - Page titles are bold text at body size (`<b>`), not `<h1>`. There are no
   section headings on the homepage.
 - Every page needs `<meta name="viewport" content="width=device-width, initial-scale=1">`
@@ -85,7 +82,7 @@ The site lives in `docs/`; GitHub Pages serves only that folder, so this
 file stays off the live site. Paths below are relative to `docs/`.
 
 ```
-index.html          homepage: name, "Human. Based in SF.", links to writing, piano, projects, quotes; then email, linkedin; then a quote the owner chose
+index.html          homepage: name, "Human. Based in San Francisco.", links to writing, piano, projects, quotes; then email, linkedin; then a quote the owner chose
 writing/index.html  /writing/  the Op. lists
 piano/index.html    /piano/    recordings
 projects/index.html /projects/ projects
@@ -108,7 +105,7 @@ The owner chose this homepage (Nov 2026). Keep it this short.
 ```html
 <p><b>Daniel Liu</b></p>
 
-<p>Human. Based in SF.</p>
+<p>Human. Based in San Francisco.</p>
 
 <p>
 <a href="/writing/">writing</a><br>
@@ -153,15 +150,14 @@ In this order, as plain paragraphs:
 
 ## Piano page (/piano/)
 
-- Mostly video, very little text. The owner said performance should carry
-  this page, not writing.
-- Each recording: one line of text (piece, venue, year, supplied by the
-  owner), then the embedded video.
-- Videos are hosted on YouTube or Vimeo and embedded with their standard
-  embed code. Never put video files in the repository.
-- After the recordings: a plain "Repertoire" line and a plain "Current
-  learning" line, each followed by an indented list (`margin-left:40px`),
-  one piece per line, in the owner\'s words.
+- Very little text. The owner said performance should carry this page, not
+  writing.
+- Three plain lines, each followed by an indented list (`margin-left:40px`),
+  one item per line, in the owner's words: "Performances", "Repertoire",
+  "Current learning".
+- Each performance is the owner's line (composer: work), linked to the video
+  on YouTube or Vimeo. No embedded players or thumbnails: the owner does not
+  want them. Never put video files in the repository.
 
 ## Quotes page (/quotes/)
 
